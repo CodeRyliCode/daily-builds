@@ -6,3 +6,4 @@ Focus areas: TypeScript and React, APIs with tests, AI agent tooling, and apps t
 
 | Day | Project | What it shows |
 |---|---|---|
+| 001 | [Rate-limited notes API](day-001-rate-limited-api/) | Token bucket rate limiting, cursor pagination, validation and safe error handling in plain Node and TypeScript |
