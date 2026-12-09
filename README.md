@@ -6,3 +6,4 @@ Focus areas: TypeScript and React, APIs with tests, AI agent tooling, and apps t
 
 | Day | Project | What it shows |
 |---|---|---|
+| 2 | [Agent guardrails and injection evals](day-002-agent-guardrails/) | Tool allowlists, arg validation, taint tracking and an eval harness using mocked models |
