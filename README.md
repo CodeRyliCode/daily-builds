@@ -6,3 +6,4 @@ Focus areas: TypeScript and React, APIs with tests, AI agent tooling, and apps t
 
 | Day | Project | What it shows |
 |---|---|---|
+| 3 | [Flaky network outbox](day-003-flaky-network-outbox/) | Offline queue with retries, jittered backoff, and idempotency keys so lost replies never create duplicates |

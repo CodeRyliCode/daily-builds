@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Flaky network outbox</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+body { font: 16px system-ui, sans-serif; max-width: 560px; margin: 2rem auto; padding: 0 1rem; }
+li { padding: .35rem 0; } .pending { color: #9a6700; } .failed { color: #b00020; }
+pre { background: #f4f4f4; padding: .5rem; min-height: 4rem; font-size: 13px; }
+input { padding: .4rem; width: 60%; }
+</style>
+</head>
+<body>
+<h1>Todos over a flaky network</h1>
+<p>Network: <b id="status">?</b></p>
+<form id="form"><input id="title" aria-label="New todo" placeholder="Add a todo" maxlength="100"> <button>Add</button> <button type="button" id="retry">Retry failed</button></form>
+<ul id="list" aria-live="polite"></ul>
+<h2>Activity</h2>
+<pre id="log"></pre>
+<script src="/client.js"></script>
+</body>
+</html>
